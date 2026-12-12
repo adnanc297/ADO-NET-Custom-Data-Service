@@ -1,0 +1,23 @@
+services:
+  api:
+    build: .
+    ports:
+      - "8000:8000"
+    environment:
+      FAILURE_THRESHOLD: "0.70"
+      ALERT_WEBHOOK_URL: ""
+      MODEL_PATH: "/app/model.joblib"
+    volumes:
+      - model_data:/app
+    restart: unless-stopped
+  simulator:
+    build: .
+    command: ["python", "-m", "app.simulator"]
+    environment:
+      API_URL: "http://api:8000"
+      SIMULATOR_INTERVAL_SECONDS: "2"
+    depends_on:
+      - api
+    restart: unless-stopped
+volumes:
+  model_data:
