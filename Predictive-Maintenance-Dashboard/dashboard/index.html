@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Predictive Maintenance | Plant Monitor</title>
+<link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+<header><div><p class="eyebrow">INDUSTRIAL ANALYTICS / LIVE MONITOR</p><h1>Predictive Maintenance</h1><p class="sub">Machine PRESS-01 · Simulated sensor stream · 24-hour failure risk</p></div><div id="status" class="status">CONNECTING</div></header>
+<main>
+<section class="hero"><div><p class="eyebrow">FAILURE PROBABILITY</p><div class="prob"><span id="prob">--</span><small>%</small></div><p id="riskText">Waiting for telemetry…</p></div><div class="gauge"><div id="gaugeFill"></div></div></section>
+<section class="metrics" id="metrics">
+<article><span>Temperature</span><strong id="temperature_c">--</strong><small>°C</small></article>
+<article><span>Vibration</span><strong id="vibration_mm_s">--</strong><small>mm/s</small></article>
+<article><span>Pressure</span><strong id="pressure_bar">--</strong><small>bar</small></article>
+<article><span>Motor current</span><strong id="motor_current_a">--</strong><small>A</small></article>
+<article><span>Motor speed</span><strong id="rpm">--</strong><small>RPM</small></article>
+</section>
+<section class="panel"><div class="panel-head"><div><p class="eyebrow">RECENT TELEMETRY</p><h2>Live readings</h2></div><span id="updated">No data yet</span></div><div class="table-wrap"><table><thead><tr><th>Time</th><th>Temp °C</th><th>Vibration</th><th>Pressure</th><th>Current A</th><th>RPM</th><th>Risk</th></tr></thead><tbody id="rows"></tbody></table></div></section>
+<section class="panel"><div class="panel-head"><div><p class="eyebrow">MAINTENANCE EVENTS</p><h2>Alert feed</h2></div><span id="alertCount">0 alerts</span></div><div id="alerts" class="alerts"><p class="muted">No alerts received.</p></div></section>
+</main><footer>Demo model trained on synthetic labelled data. Not for safety-critical decisions.</footer>
+<script src="/static/dashboard.js"></script>
+</body></html>
