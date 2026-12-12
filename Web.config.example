@@ -1,0 +1,9 @@
+<?xml version="1.0"?>
+<configuration>
+  <connectionStrings>
+    <add name="DefaultConnection" connectionString="Data Source=(localdb)\MSSQLLocalDB;Initial Catalog=AdoNetDataServiceDb;Integrated Security=True" providerName="System.Data.SqlClient" />
+  </connectionStrings>
+  <appSettings>
+    <add key="ProductCacheSeconds" value="60" />
+  </appSettings>
+</configuration>
